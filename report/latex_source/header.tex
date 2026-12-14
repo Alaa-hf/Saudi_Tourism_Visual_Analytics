@@ -1,0 +1,43 @@
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\definecolor{Navy}{HTML}{193247}
+\definecolor{Teal}{HTML}{176B83}
+\definecolor{Muted}{HTML}{526779}
+\titleformat{\section}{\Large\sffamily\bfseries\color{Navy}}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{Teal}}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.65em}
+\captionsetup{font=small,labelfont={bf,color=Navy},justification=raggedright,singlelinecheck=false}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.62em}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{Muted}SAUDI DOMESTIC TOURISM}
+\fancyhead[R]{\small\sffamily\color{Muted}515PMDS-3}
+\fancyfoot[L]{\small\sffamily\color{Muted}Ala Alsagoor \enspace | \enspace Najran University}
+\fancyfoot[R]{\small\sffamily\color{Navy}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\maketitle}{%
+\begin{titlepage}
+\thispagestyle{empty}
+\sffamily\color{Navy}
+\noindent{\Large\bfseries NAJRAN UNIVERSITY}\par
+\vspace{0.2cm}{\large College of Computer Science and Information Systems}\par
+{Professional Master of Data Science}\par
+\vspace{0.9cm}\noindent\textcolor{Teal}{\rule{\textwidth}{2pt}}\par
+\vspace{1cm}{\small\bfseries\color{Teal} FINAL COURSE PROJECT \quad | \quad DATA VISUALIZATION}\par
+\vspace{0.5cm}{\Huge\bfseries Saudi Domestic Tourism}\par
+\vspace{0.4cm}{\LARGE Visual Analytics of Demand and Spending Across Destinations}\par
+\vspace{0.35cm}{\large January--September 2023}\par
+\vfill
+\begin{tabular}{@{}ll@{}}
+\textcolor{Muted}{Student} & \textbf{Ala Alsagoor}\\[0.45em]
+\textcolor{Muted}{Academic Number} & 447300049\\[0.45em]
+\textcolor{Muted}{Course} & Data Visualization (515PMDS-3)\\[0.45em]
+\textcolor{Muted}{Instructor} & Dr. Adel Alsulaiman\\[0.45em]
+\textcolor{Muted}{Submission date} & 13 December 2026\\[0.45em]
+\textcolor{Muted}{Academic year} & 2026--2027
+\end{tabular}\par
+\vspace{0.8cm}\noindent\textcolor{Teal}{\rule{\textwidth}{1pt}}\par
+\end{titlepage}}

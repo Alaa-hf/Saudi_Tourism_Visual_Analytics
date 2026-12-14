@@ -1,0 +1,3 @@
+Dataset,Observations,Percentage,Start_Date,End_Date
+Training,246,66.66666666666666,2023-01-01,2023-06-01
+Testing,123,33.33333333333333,2023-07-01,2023-09-01

@@ -1,0 +1,195 @@
+CELL 1
+CELL 2
+Raw dataset shape: (36, 49)
+CELL 4
+Number of regions: 13
+Number of destinations: 41
+CELL 6
+Monthly indicator rows: 18
+Valid months: 9
+CELL 8
+Long dataset shape: (738, 8)
+CELL 10
+Missing or invalid values: 0
+Negative values: 0
+Zero values: 0
+CELL 12
+Analytical dataset shape: (369, 9)
+CELL 14
+
+Data types:
+Year                         int64
+Month                       object
+Month_Number                 int64
+Date                datetime64[ns]
+Region                      object
+Destination                 object
+Destination_Type            object
+Tourists                     int64
+Spending_SAR                 int64
+dtype: object
+
+All structural validation checks passed.
+CELL 16
+Maximum tourist discrepancy: 0
+Maximum spending discrepancy (SAR): 4
+
+Aggregate reconciliation passed.
+CELL 18
+Data preparation completed successfully.
+Final dataset shape: (369, 9)
+Saved to: <verification-project-root>/data/processed/saudi_domestic_tourism_2023.csv
+CELL 20
+EDA environment is ready.
+CELL 22
+CELL 24
+CELL 26
+CELL 27
+CELL 29
+Total recorded overnight visitor counts: 59,685,789
+Total tourism spending: 89,429,213,712 SAR
+CELL 30
+CELL 31
+Top 10 destination categories by tourist volume:
+Top 10 destination categories by tourism spending:
+CELL 32
+CELL 34
+CELL 35
+CELL 37
+CELL 38
+CELL 39
+CELL 41
+CELL 43
+============================================================
+EXPLORATORY DATA ANALYSIS SUMMARY
+============================================================
+
+1. Dataset Coverage
+Observations: 369
+Regions: 13
+Destination categories: 41
+Months: 9
+
+2. National Indicators
+Recorded overnight visitor counts: 59,685,789
+Total Spending: 89,429,213,712 SAR
+
+3. Geographic Findings
+Highest tourist volume region: Makkah Province
+Highest spending region: Makkah Province
+Highest tourist volume destination category: Riyadh
+Highest spending destination category: Riyadh
+
+4. Temporal Findings
+Peak tourist month: June
+Peak spending month: June
+
+5. Statistical Relationships
+Pearson correlation: 0.9302
+Spearman correlation: 0.9608
+
+6. Distribution Characteristics
+Tourist volume skewness: 2.2030
+Spending skewness: 3.9063
+
+7. Potential Outliers
+Tourists: 25 observations (6.78%)
+Spending_SAR: 28 observations (7.59%)
+
+All flagged observations were retained.
+
+EDA completed successfully.
+Outputs directory: <verification-project-root>/outputs/eda
+CELL 45
+Scikit-learn version: 1.8.0
+Modeling environment is ready.
+CELL 47
+Temporal split validation passed.
+CELL 49
+Baseline predicted spending: 256,620,105.24 SAR
+CELL 51
+Regression Model Parameters
+Slope: 1,958.9361
+Intercept: -53,995,108.06 SAR
+
+Estimated regression equation:
+Spending = -53,995,108.06 + (1,958.9361 × Tourists)
+CELL 53
+CELL 54
+CELL 55
+CELL 57
+Negative predictions: 35
+CELL 58
+CELL 60
+Mean residual: -61,522,281.00 SAR
+CELL 62
+CELL 63
+CELL 64
+Top 10 destination categories by MAE:
+CELL 65
+CELL 67
+CELL 68
+CELL 70
+Original training observations: 246
+Flagged training observations: 21
+Sensitivity training observations: 225
+CELL 72
+Model artifacts saved successfully.
+CELL 73
+Dashboard dataset shape: (369, 18)
+Testing predictions: 123
+Dashboard dataset saved to:
+<verification-project-root>/data/processed/tourism_dashboard_data.csv
+CELL 75
+=================================================================
+REGRESSION MODELING AND EVALUATION SUMMARY
+=================================================================
+
+1. Dataset Split
+Training observations: 246
+Testing observations: 123
+
+2. Regression Parameters
+Coefficient: 1,958.9361
+Intercept: -53,995,108.06 SAR
+
+3. Linear Regression Testing Performance
+R2: 0.7891
+MAE: 97,884,450.70 SAR
+RMSE: 156,062,677.52 SAR
+
+4. Baseline Testing Performance
+R2: -0.0159
+MAE: 239,552,198.10 SAR
+RMSE: 342,546,003.61 SAR
+
+5. Comparison with Baseline
+MAE reduction: 59.14%
+RMSE reduction: 54.44%
+
+6. Geographic Error Findings
+Highest MAE region: Riyadh Province
+Highest relative error region: Madinah Province
+Highest MAE destination: Makkah
+
+7. Temporal Error Findings
+Highest MAE month: August
+
+8. Largest Individual Estimation Error
+Region: Makkah Province
+Destination: Jeddah
+Month: August
+Actual spending: 1,006,720,007.00 SAR
+Predicted spending: 1,560,148,682.37 SAR
+Absolute error: 553,428,675.37 SAR
+
+9. Model Limitations
+Negative testing predictions: 35
+Underestimated observations: 66
+Overestimated observations: 57
+
+10. Sensitivity Analysis
+
+Modeling completed successfully.
+Outputs directory: <verification-project-root>/outputs/modeling
+REPLAY_OK

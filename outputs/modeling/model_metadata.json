@@ -1,0 +1,33 @@
+{
+    "model": "Simple Linear Regression",
+    "baseline": "DummyRegressor - Mean",
+    "features": [
+        "Tourists"
+    ],
+    "target": "Spending_SAR",
+    "training_period": "January-June 2023",
+    "testing_period": "July-September 2023",
+    "training_observations": 246,
+    "testing_observations": 123,
+    "coefficient": 1958.936140512223,
+    "intercept": -53995108.055419445,
+    "model_parameters": {
+        "copy_X": true,
+        "fit_intercept": true,
+        "n_jobs": null,
+        "positive": false,
+        "tol": 1e-06
+    },
+    "random_seed": null,
+    "random_seed_note": "No randomized split or stochastic fitting was used.",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "scikit_learn_version": "1.10.0",
+    "evaluation_metrics": [
+        "R2",
+        "MAE",
+        "RMSE"
+    ],
+    "outliers_retained_in_primary_model": true,
+    "causal_interpretation": false
+}

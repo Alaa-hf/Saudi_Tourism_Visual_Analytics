@@ -1,0 +1,26 @@
+Numerical replay comparison, 13 December 2026. CSV tables compared with tolerance rtol=1e-8, atol=1e-5; dtype variation allowed. Original files unchanged.
+
+data/processed/saudi_domestic_tourism_2023.csv: MATCH
+data/processed/tourism_dashboard_data.csv: MATCH
+data/raw/Domestic Tourists Number  by Destination.csv: MATCH
+outputs/aggregate_reconciliation.csv: MATCH
+outputs/data_quality_audit.csv: MATCH
+outputs/eda/correlation_summary.csv: MATCH
+outputs/eda/descriptive_statistics.csv: MATCH
+outputs/eda/destination_summary.csv: MATCH
+outputs/eda/flagged_observations.csv: MATCH
+outputs/eda/monthly_summary.csv: MATCH
+outputs/eda/outlier_summary.csv: MATCH
+outputs/eda/regional_correlations.csv: MATCH
+outputs/eda/regional_monthly_summary.csv: MATCH
+outputs/eda/regional_summary.csv: MATCH
+outputs/modeling/baseline_comparison.csv: MATCH
+outputs/modeling/destination_model_errors.csv: MATCH
+outputs/modeling/largest_estimation_errors.csv: MATCH
+outputs/modeling/model_evaluation.csv: MATCH
+outputs/modeling/monthly_model_errors.csv: MATCH
+outputs/modeling/regional_model_errors.csv: MATCH
+outputs/modeling/regression_parameters.csv: MATCH
+outputs/modeling/sensitivity_analysis.csv: MATCH
+outputs/modeling/test_predictions.csv: MATCH
+outputs/modeling/train_test_split.csv: MATCH

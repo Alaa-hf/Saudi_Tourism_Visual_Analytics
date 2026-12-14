@@ -1,0 +1,370 @@
+﻿Year,Month,Month_Number,Date,Region,Destination,Destination_Type,Tourists,Spending_SAR
+2023,January,1,2023-01-01,AlQassim Province,Buraydah,Named Destination,208857,214107673
+2023,January,1,2023-01-01,AlQassim Province,Other AlQassim,Other,17999,31781389
+2023,January,1,2023-01-01,AlQassim Province,Rass,Named Destination,5322,21297550
+2023,January,1,2023-01-01,AlQassim Province,Unayzah,Named Destination,41121,56378504
+2023,January,1,2023-01-01,Albaha province,Al Bahah,Named Destination,22752,23231191
+2023,January,1,2023-01-01,Albaha province,BILJURASHI,Named Destination,5727,5122769
+2023,January,1,2023-01-01,Albaha province,Other AlBaha,Other,11099,5948499
+2023,January,1,2023-01-01,Aseer Province,Abha,Named Destination,99792,127687261
+2023,January,1,2023-01-01,Aseer Province,Khamis Mushait,Named Destination,114403,124522642
+2023,January,1,2023-01-01,Aseer Province,Other Aseer,Other,315975,274475153
+2023,January,1,2023-01-01,Eastern Province,Al Ahsa,Named Destination,183465,141283002
+2023,January,1,2023-01-01,Eastern Province,Al Khobar,Named Destination,98894,107196505
+2023,January,1,2023-01-01,Eastern Province,Dammam,Named Destination,316248,460369867
+2023,January,1,2023-01-01,Eastern Province,Other Eastern,Other,338716,378952587
+2023,January,1,2023-01-01,Hail Province,Hail,Named Destination,110765,219263893
+2023,January,1,2023-01-01,Hail Province,Other Hail,Other,10958,24731072
+2023,January,1,2023-01-01,Jazan Province,Jazan,Named Destination,257252,161476368
+2023,January,1,2023-01-01,Jazan Province,Other Jazan,Other,109130,119640038
+2023,January,1,2023-01-01,Jouf Province,Al Qurayyat,Named Destination,23371,30929883
+2023,January,1,2023-01-01,Jouf Province,Other Jouf,Other,6418,4324835
+2023,January,1,2023-01-01,Jouf Province,Sakaka,Named Destination,42864,113215614
+2023,January,1,2023-01-01,Madinah Province,Al Ula,Named Destination,29802,34983982
+2023,January,1,2023-01-01,Madinah Province,Madinah,Named Destination,308634,318351369
+2023,January,1,2023-01-01,Madinah Province,Other Madinah,Other,19156,12786633
+2023,January,1,2023-01-01,Madinah Province,Yanbu,Named Destination,60674,93062875
+2023,January,1,2023-01-01,Makkah Province,Jeddah,Named Destination,687093,1008632744
+2023,January,1,2023-01-01,Makkah Province,Makkah,Named Destination,499061,627352158
+2023,January,1,2023-01-01,Makkah Province,Other Makkah,Other,335136,185129589
+2023,January,1,2023-01-01,Makkah Province,Rabigh,Named Destination,34818,15440035
+2023,January,1,2023-01-01,Makkah Province,Taif,Named Destination,132354,125017546
+2023,January,1,2023-01-01,Najran Province,Najran,Named Destination,80112,136670491
+2023,January,1,2023-01-01,Najran Province,Other Najran,Other,24042,32295234
+2023,January,1,2023-01-01,Northern Borders Province,Arar,Named Destination,51744,127434879
+2023,January,1,2023-01-01,Northern Borders Province,Other NB,Other,39882,67992332
+2023,January,1,2023-01-01,Riyadh Province,Other Riyadh,Other,298109,591767335
+2023,January,1,2023-01-01,Riyadh Province,Riyadh,Named Destination,1035749,2293543087
+2023,January,1,2023-01-01,Tabuk Province,Al Wajh,Named Destination,12999,7627523
+2023,January,1,2023-01-01,Tabuk Province,Duba,Named Destination,24770,11969849
+2023,January,1,2023-01-01,Tabuk Province,Other Tabuk,Other,21229,22478754
+2023,January,1,2023-01-01,Tabuk Province,Tabuk,Named Destination,113904,236951459
+2023,January,1,2023-01-01,Tabuk Province,Umluj,Named Destination,14777,15644434
+2023,February,2,2023-02-01,AlQassim Province,Buraydah,Named Destination,322066,360134421
+2023,February,2,2023-02-01,AlQassim Province,Other AlQassim,Other,51459,67934310
+2023,February,2,2023-02-01,AlQassim Province,Rass,Named Destination,17705,13470617
+2023,February,2,2023-02-01,AlQassim Province,Unayzah,Named Destination,36824,47962288
+2023,February,2,2023-02-01,Albaha province,Al Bahah,Named Destination,22506,35529854
+2023,February,2,2023-02-01,Albaha province,BILJURASHI,Named Destination,5896,6003464
+2023,February,2,2023-02-01,Albaha province,Other AlBaha,Other,1957,1852780
+2023,February,2,2023-02-01,Aseer Province,Abha,Named Destination,118155,154370296
+2023,February,2,2023-02-01,Aseer Province,Khamis Mushait,Named Destination,93211,146957304
+2023,February,2,2023-02-01,Aseer Province,Other Aseer,Other,229639,253096864
+2023,February,2,2023-02-01,Eastern Province,Al Ahsa,Named Destination,209560,282175039
+2023,February,2,2023-02-01,Eastern Province,Al Khobar,Named Destination,106575,128440373
+2023,February,2,2023-02-01,Eastern Province,Dammam,Named Destination,283108,343435464
+2023,February,2,2023-02-01,Eastern Province,Other Eastern,Other,318738,331389206
+2023,February,2,2023-02-01,Hail Province,Hail,Named Destination,117447,210853561
+2023,February,2,2023-02-01,Hail Province,Other Hail,Other,7012,11533778
+2023,February,2,2023-02-01,Jazan Province,Jazan,Named Destination,152880,96485232
+2023,February,2,2023-02-01,Jazan Province,Other Jazan,Other,89856,79481070
+2023,February,2,2023-02-01,Jouf Province,Al Qurayyat,Named Destination,20304,50624188
+2023,February,2,2023-02-01,Jouf Province,Other Jouf,Other,7161,18560384
+2023,February,2,2023-02-01,Jouf Province,Sakaka,Named Destination,49987,94211959
+2023,February,2,2023-02-01,Madinah Province,Al Ula,Named Destination,26192,56275298
+2023,February,2,2023-02-01,Madinah Province,Madinah,Named Destination,293251,313423782
+2023,February,2,2023-02-01,Madinah Province,Other Madinah,Other,9694,10770829
+2023,February,2,2023-02-01,Madinah Province,Yanbu,Named Destination,55209,71524601
+2023,February,2,2023-02-01,Makkah Province,Jeddah,Named Destination,633102,1014478326
+2023,February,2,2023-02-01,Makkah Province,Makkah,Named Destination,464559,640337802
+2023,February,2,2023-02-01,Makkah Province,Other Makkah,Other,162474,143471934
+2023,February,2,2023-02-01,Makkah Province,Rabigh,Named Destination,30682,13375859
+2023,February,2,2023-02-01,Makkah Province,Taif,Named Destination,126313,101844804
+2023,February,2,2023-02-01,Najran Province,Najran,Named Destination,63445,127317874
+2023,February,2,2023-02-01,Najran Province,Other Najran,Other,11009,34827413
+2023,February,2,2023-02-01,Northern Borders Province,Arar,Named Destination,53417,136355480
+2023,February,2,2023-02-01,Northern Borders Province,Other NB,Other,36397,41280158
+2023,February,2,2023-02-01,Riyadh Province,Other Riyadh,Other,213486,344349477
+2023,February,2,2023-02-01,Riyadh Province,Riyadh,Named Destination,890774,1876232600
+2023,February,2,2023-02-01,Tabuk Province,Al Wajh,Named Destination,11431,7013989
+2023,February,2,2023-02-01,Tabuk Province,Duba,Named Destination,21966,10554413
+2023,February,2,2023-02-01,Tabuk Province,Other Tabuk,Other,21452,12953222
+2023,February,2,2023-02-01,Tabuk Province,Tabuk,Named Destination,95561,269274056
+2023,February,2,2023-02-01,Tabuk Province,Umluj,Named Destination,13608,10531981
+2023,March,3,2023-03-01,AlQassim Province,Buraydah,Named Destination,212256,362807090
+2023,March,3,2023-03-01,AlQassim Province,Other AlQassim,Other,38452,44200964
+2023,March,3,2023-03-01,AlQassim Province,Rass,Named Destination,6123,9451789
+2023,March,3,2023-03-01,AlQassim Province,Unayzah,Named Destination,48268,45903879
+2023,March,3,2023-03-01,Albaha province,Al Bahah,Named Destination,35111,51446924
+2023,March,3,2023-03-01,Albaha province,BILJURASHI,Named Destination,6260,5075002
+2023,March,3,2023-03-01,Albaha province,Other AlBaha,Other,11862,8402144
+2023,March,3,2023-03-01,Aseer Province,Abha,Named Destination,164027,272250322
+2023,March,3,2023-03-01,Aseer Province,Khamis Mushait,Named Destination,118037,199161798
+2023,March,3,2023-03-01,Aseer Province,Other Aseer,Other,210075,191692070
+2023,March,3,2023-03-01,Eastern Province,Al Ahsa,Named Destination,231594,162481889
+2023,March,3,2023-03-01,Eastern Province,Al Khobar,Named Destination,140433,155391142
+2023,March,3,2023-03-01,Eastern Province,Dammam,Named Destination,347437,537858615
+2023,March,3,2023-03-01,Eastern Province,Other Eastern,Other,373478,544091402
+2023,March,3,2023-03-01,Hail Province,Hail,Named Destination,149274,246838209
+2023,March,3,2023-03-01,Hail Province,Other Hail,Other,47187,54368820
+2023,March,3,2023-03-01,Jazan Province,Jazan,Named Destination,70799,101158151
+2023,March,3,2023-03-01,Jazan Province,Other Jazan,Other,114316,185485540
+2023,March,3,2023-03-01,Jouf Province,Al Qurayyat,Named Destination,25840,22051185
+2023,March,3,2023-03-01,Jouf Province,Other Jouf,Other,8076,20541376
+2023,March,3,2023-03-01,Jouf Province,Sakaka,Named Destination,61972,115305532
+2023,March,3,2023-03-01,Madinah Province,Al Ula,Named Destination,29918,43520004
+2023,March,3,2023-03-01,Madinah Province,Madinah,Named Destination,353038,485995510
+2023,March,3,2023-03-01,Madinah Province,Other Madinah,Other,41567,28671109
+2023,March,3,2023-03-01,Madinah Province,Yanbu,Named Destination,66738,97113057
+2023,March,3,2023-03-01,Makkah Province,Jeddah,Named Destination,832742,1760143445
+2023,March,3,2023-03-01,Makkah Province,Makkah,Named Destination,713234,800889901
+2023,March,3,2023-03-01,Makkah Province,Other Makkah,Other,149876,156826443
+2023,March,3,2023-03-01,Makkah Province,Rabigh,Named Destination,31234,21078221
+2023,March,3,2023-03-01,Makkah Province,Taif,Named Destination,195834,321933038
+2023,March,3,2023-03-01,Najran Province,Najran,Named Destination,64120,147637418
+2023,March,3,2023-03-01,Najran Province,Other Najran,Other,12715,11795217
+2023,March,3,2023-03-01,Northern Borders Province,Arar,Named Destination,49042,126501425
+2023,March,3,2023-03-01,Northern Borders Province,Other NB,Other,35111,51689634
+2023,March,3,2023-03-01,Riyadh Province,Other Riyadh,Other,237907,489942155
+2023,March,3,2023-03-01,Riyadh Province,Riyadh,Named Destination,914755,1975052191
+2023,March,3,2023-03-01,Tabuk Province,Al Wajh,Named Destination,14747,10334665
+2023,March,3,2023-03-01,Tabuk Province,Duba,Named Destination,23170,14667995
+2023,March,3,2023-03-01,Tabuk Province,Other Tabuk,Other,34792,10040966
+2023,March,3,2023-03-01,Tabuk Province,Tabuk,Named Destination,126358,286636819
+2023,March,3,2023-03-01,Tabuk Province,Umluj,Named Destination,17915,10764205
+2023,April,4,2023-04-01,AlQassim Province,Buraydah,Named Destination,422328,717671417
+2023,April,4,2023-04-01,AlQassim Province,Other AlQassim,Other,43468,143605633
+2023,April,4,2023-04-01,AlQassim Province,Rass,Named Destination,39601,36340099
+2023,April,4,2023-04-01,AlQassim Province,Unayzah,Named Destination,54530,71816374
+2023,April,4,2023-04-01,Albaha province,Al Bahah,Named Destination,51815,83069769
+2023,April,4,2023-04-01,Albaha province,BILJURASHI,Named Destination,5697,5051679
+2023,April,4,2023-04-01,Albaha province,Other AlBaha,Other,11975,8734238
+2023,April,4,2023-04-01,Aseer Province,Abha,Named Destination,166495,219436899
+2023,April,4,2023-04-01,Aseer Province,Khamis Mushait,Named Destination,163901,274183744
+2023,April,4,2023-04-01,Aseer Province,Other Aseer,Other,156268,230805434
+2023,April,4,2023-04-01,Eastern Province,Al Ahsa,Named Destination,225111,235242394
+2023,April,4,2023-04-01,Eastern Province,Al Khobar,Named Destination,131432,159023357
+2023,April,4,2023-04-01,Eastern Province,Dammam,Named Destination,335233,546483258
+2023,April,4,2023-04-01,Eastern Province,Other Eastern,Other,424992,633257135
+2023,April,4,2023-04-01,Hail Province,Hail,Named Destination,136905,318966020
+2023,April,4,2023-04-01,Hail Province,Other Hail,Other,22873,38096302
+2023,April,4,2023-04-01,Jazan Province,Jazan,Named Destination,71808,102211888
+2023,April,4,2023-04-01,Jazan Province,Other Jazan,Other,115080,184605380
+2023,April,4,2023-04-01,Jouf Province,Al Qurayyat,Named Destination,28290,40212182
+2023,April,4,2023-04-01,Jouf Province,Other Jouf,Other,7790,11555656
+2023,April,4,2023-04-01,Jouf Province,Sakaka,Named Destination,60287,84650316
+2023,April,4,2023-04-01,Madinah Province,Al Ula,Named Destination,25303,26727623
+2023,April,4,2023-04-01,Madinah Province,Madinah,Named Destination,429930,493494778
+2023,April,4,2023-04-01,Madinah Province,Other Madinah,Other,34299,33292553
+2023,April,4,2023-04-01,Madinah Province,Yanbu,Named Destination,53287,68743872
+2023,April,4,2023-04-01,Makkah Province,Jeddah,Named Destination,833495,1512914390
+2023,April,4,2023-04-01,Makkah Province,Makkah,Named Destination,842660,1195555270
+2023,April,4,2023-04-01,Makkah Province,Other Makkah,Other,125183,118096176
+2023,April,4,2023-04-01,Makkah Province,Rabigh,Named Destination,28290,20439284
+2023,April,4,2023-04-01,Makkah Province,Taif,Named Destination,288298,309483993
+2023,April,4,2023-04-01,Najran Province,Najran,Named Destination,82932,129849105
+2023,April,4,2023-04-01,Najran Province,Other Najran,Other,12686,14914762
+2023,April,4,2023-04-01,Northern Borders Province,Arar,Named Destination,44019,60090798
+2023,April,4,2023-04-01,Northern Borders Province,Other NB,Other,48831,86029228
+2023,April,4,2023-04-01,Riyadh Province,Other Riyadh,Other,281574,478466548
+2023,April,4,2023-04-01,Riyadh Province,Riyadh,Named Destination,736589,1394137153
+2023,April,4,2023-04-01,Tabuk Province,Al Wajh,Named Destination,14757,18282348
+2023,April,4,2023-04-01,Tabuk Province,Duba,Named Destination,21227,15257461
+2023,April,4,2023-04-01,Tabuk Province,Other Tabuk,Other,37782,18797627
+2023,April,4,2023-04-01,Tabuk Province,Tabuk,Named Destination,102141,200885882
+2023,April,4,2023-04-01,Tabuk Province,Umluj,Named Destination,18552,16496826
+2023,May,5,2023-05-01,AlQassim Province,Buraydah,Named Destination,172424,278724636
+2023,May,5,2023-05-01,AlQassim Province,Other AlQassim,Other,14244,8899123
+2023,May,5,2023-05-01,AlQassim Province,Rass,Named Destination,13898,19799516
+2023,May,5,2023-05-01,AlQassim Province,Unayzah,Named Destination,33116,52617022
+2023,May,5,2023-05-01,Albaha province,Al Bahah,Named Destination,41293,44208034
+2023,May,5,2023-05-01,Albaha province,BILJURASHI,Named Destination,12948,15636378
+2023,May,5,2023-05-01,Albaha province,Other AlBaha,Other,5762,7138467
+2023,May,5,2023-05-01,Aseer Province,Abha,Named Destination,151989,186365367
+2023,May,5,2023-05-01,Aseer Province,Khamis Mushait,Named Destination,110741,125556462
+2023,May,5,2023-05-01,Aseer Province,Other Aseer,Other,142931,136845647
+2023,May,5,2023-05-01,Eastern Province,Al Ahsa,Named Destination,179756,131339150
+2023,May,5,2023-05-01,Eastern Province,Al Khobar,Named Destination,126165,154624470
+2023,May,5,2023-05-01,Eastern Province,Dammam,Named Destination,278106,533918538
+2023,May,5,2023-05-01,Eastern Province,Other Eastern,Other,299322,422179311
+2023,May,5,2023-05-01,Hail Province,Hail,Named Destination,83642,150300987
+2023,May,5,2023-05-01,Hail Province,Other Hail,Other,13321,24529836
+2023,May,5,2023-05-01,Jazan Province,Jazan,Named Destination,45835,64070208
+2023,May,5,2023-05-01,Jazan Province,Other Jazan,Other,31640,42995963
+2023,May,5,2023-05-01,Jouf Province,Al Qurayyat,Named Destination,19219,27421599
+2023,May,5,2023-05-01,Jouf Province,Other Jouf,Other,5111,3824035
+2023,May,5,2023-05-01,Jouf Province,Sakaka,Named Destination,37888,42076961
+2023,May,5,2023-05-01,Madinah Province,Al Ula,Named Destination,15156,20201044
+2023,May,5,2023-05-01,Madinah Province,Madinah,Named Destination,258444,300017370
+2023,May,5,2023-05-01,Madinah Province,Other Madinah,Other,18115,16612941
+2023,May,5,2023-05-01,Madinah Province,Yanbu,Named Destination,55865,80910789
+2023,May,5,2023-05-01,Makkah Province,Jeddah,Named Destination,676313,1282826109
+2023,May,5,2023-05-01,Makkah Province,Makkah,Named Destination,349364,416230205
+2023,May,5,2023-05-01,Makkah Province,Other Makkah,Other,130911,164490155
+2023,May,5,2023-05-01,Makkah Province,Rabigh,Named Destination,24199,17100753
+2023,May,5,2023-05-01,Makkah Province,Taif,Named Destination,214597,158388068
+2023,May,5,2023-05-01,Najran Province,Najran,Named Destination,54481,84055247
+2023,May,5,2023-05-01,Najran Province,Other Najran,Other,7242,7509582
+2023,May,5,2023-05-01,Northern Borders Province,Arar,Named Destination,28017,88836206
+2023,May,5,2023-05-01,Northern Borders Province,Other NB,Other,27445,38919128
+2023,May,5,2023-05-01,Riyadh Province,Other Riyadh,Other,229222,336894390
+2023,May,5,2023-05-01,Riyadh Province,Riyadh,Named Destination,806277,1250623154
+2023,May,5,2023-05-01,Tabuk Province,Al Wajh,Named Destination,12107,13658303
+2023,May,5,2023-05-01,Tabuk Province,Duba,Named Destination,19261,10867026
+2023,May,5,2023-05-01,Tabuk Province,Other Tabuk,Other,33975,15101110
+2023,May,5,2023-05-01,Tabuk Province,Tabuk,Named Destination,104742,191436858
+2023,May,5,2023-05-01,Tabuk Province,Umluj,Named Destination,14986,13267686
+2023,June,6,2023-06-01,AlQassim Province,Buraydah,Named Destination,402264,733097263
+2023,June,6,2023-06-01,AlQassim Province,Other AlQassim,Other,77292,87681814
+2023,June,6,2023-06-01,AlQassim Province,Rass,Named Destination,39656,107365859
+2023,June,6,2023-06-01,AlQassim Province,Unayzah,Named Destination,82512,86664564
+2023,June,6,2023-06-01,Albaha province,Al Bahah,Named Destination,189637,495517215
+2023,June,6,2023-06-01,Albaha province,BILJURASHI,Named Destination,35046,49682078
+2023,June,6,2023-06-01,Albaha province,Other AlBaha,Other,35480,67971781
+2023,June,6,2023-06-01,Aseer Province,Abha,Named Destination,485386,810022468
+2023,June,6,2023-06-01,Aseer Province,Khamis Mushait,Named Destination,339234,541973066
+2023,June,6,2023-06-01,Aseer Province,Other Aseer,Other,440497,614879304
+2023,June,6,2023-06-01,Eastern Province,Al Ahsa,Named Destination,294403,421780456
+2023,June,6,2023-06-01,Eastern Province,Al Khobar,Named Destination,162053,200853400
+2023,June,6,2023-06-01,Eastern Province,Dammam,Named Destination,373471,651417322
+2023,June,6,2023-06-01,Eastern Province,Other Eastern,Other,534666,715160291
+2023,June,6,2023-06-01,Hail Province,Hail,Named Destination,230254,479666654
+2023,June,6,2023-06-01,Hail Province,Other Hail,Other,5715,15882026
+2023,June,6,2023-06-01,Jazan Province,Jazan,Named Destination,76757,154822920
+2023,June,6,2023-06-01,Jazan Province,Other Jazan,Other,73971,137714331
+2023,June,6,2023-06-01,Jouf Province,Al Qurayyat,Named Destination,46552,135304937
+2023,June,6,2023-06-01,Jouf Province,Other Jouf,Other,12127,34829347
+2023,June,6,2023-06-01,Jouf Province,Sakaka,Named Destination,79193,138782551
+2023,June,6,2023-06-01,Madinah Province,Al Ula,Named Destination,38457,74787285
+2023,June,6,2023-06-01,Madinah Province,Madinah,Named Destination,473999,601906586
+2023,June,6,2023-06-01,Madinah Province,Other Madinah,Other,55471,154168317
+2023,June,6,2023-06-01,Madinah Province,Yanbu,Named Destination,69379,79037414
+2023,June,6,2023-06-01,Makkah Province,Jeddah,Named Destination,855261,1978324499
+2023,June,6,2023-06-01,Makkah Province,Makkah,Named Destination,1079205,3787492933
+2023,June,6,2023-06-01,Makkah Province,Other Makkah,Other,231961,412939607
+2023,June,6,2023-06-01,Makkah Province,Rabigh,Named Destination,36916,20746206
+2023,June,6,2023-06-01,Makkah Province,Taif,Named Destination,466812,827991589
+2023,June,6,2023-06-01,Najran Province,Najran,Named Destination,135687,412830575
+2023,June,6,2023-06-01,Najran Province,Other Najran,Other,17473,28411366
+2023,June,6,2023-06-01,Northern Borders Province,Arar,Named Destination,68064,182987201
+2023,June,6,2023-06-01,Northern Borders Province,Other NB,Other,63277,186924879
+2023,June,6,2023-06-01,Riyadh Province,Other Riyadh,Other,420715,616374693
+2023,June,6,2023-06-01,Riyadh Province,Riyadh,Named Destination,1031977,2432701747
+2023,June,6,2023-06-01,Tabuk Province,Al Wajh,Named Destination,19674,18907914
+2023,June,6,2023-06-01,Tabuk Province,Duba,Named Destination,27346,27200222
+2023,June,6,2023-06-01,Tabuk Province,Other Tabuk,Other,58093,72577379
+2023,June,6,2023-06-01,Tabuk Province,Tabuk,Named Destination,151540,400297306
+2023,June,6,2023-06-01,Tabuk Province,Umluj,Named Destination,24363,23913625
+2023,July,7,2023-07-01,AlQassim Province,Buraydah,Named Destination,271394,408598619
+2023,July,7,2023-07-01,AlQassim Province,Other AlQassim,Other,22579,29737475
+2023,July,7,2023-07-01,AlQassim Province,Rass,Named Destination,13966,25101938
+2023,July,7,2023-07-01,AlQassim Province,Unayzah,Named Destination,45232,56521650
+2023,July,7,2023-07-01,Albaha province,Al Bahah,Named Destination,199619,285041428
+2023,July,7,2023-07-01,Albaha province,BILJURASHI,Named Destination,13983,12608165
+2023,July,7,2023-07-01,Albaha province,Other AlBaha,Other,34283,39170977
+2023,July,7,2023-07-01,Aseer Province,Abha,Named Destination,625468,902826077
+2023,July,7,2023-07-01,Aseer Province,Khamis Mushait,Named Destination,300597,556650684
+2023,July,7,2023-07-01,Aseer Province,Other Aseer,Other,265101,300605367
+2023,July,7,2023-07-01,Eastern Province,Al Ahsa,Named Destination,220071,158400672
+2023,July,7,2023-07-01,Eastern Province,Al Khobar,Named Destination,137027,173919299
+2023,July,7,2023-07-01,Eastern Province,Dammam,Named Destination,384894,511416279
+2023,July,7,2023-07-01,Eastern Province,Other Eastern,Other,327213,646025540
+2023,July,7,2023-07-01,Hail Province,Hail,Named Destination,127189,235847219
+2023,July,7,2023-07-01,Hail Province,Other Hail,Other,1007,396267
+2023,July,7,2023-07-01,Jazan Province,Jazan,Named Destination,65987,64681361
+2023,July,7,2023-07-01,Jazan Province,Other Jazan,Other,50413,46966009
+2023,July,7,2023-07-01,Jouf Province,Al Qurayyat,Named Destination,30331,39748205
+2023,July,7,2023-07-01,Jouf Province,Other Jouf,Other,7917,14787286
+2023,July,7,2023-07-01,Jouf Province,Sakaka,Named Destination,52995,55484399
+2023,July,7,2023-07-01,Madinah Province,Al Ula,Named Destination,27394,29054590
+2023,July,7,2023-07-01,Madinah Province,Madinah,Named Destination,379938,328394734
+2023,July,7,2023-07-01,Madinah Province,Other Madinah,Other,9558,25689730
+2023,July,7,2023-07-01,Madinah Province,Yanbu,Named Destination,75884,73679692
+2023,July,7,2023-07-01,Makkah Province,Jeddah,Named Destination,885079,1463582616
+2023,July,7,2023-07-01,Makkah Province,Makkah,Named Destination,462309,517983907
+2023,July,7,2023-07-01,Makkah Province,Other Makkah,Other,131886,147387303
+2023,July,7,2023-07-01,Makkah Province,Rabigh,Named Destination,31958,19962967
+2023,July,7,2023-07-01,Makkah Province,Taif,Named Destination,534519,582723463
+2023,July,7,2023-07-01,Najran Province,Najran,Named Destination,84453,93620374
+2023,July,7,2023-07-01,Najran Province,Other Najran,Other,15072,13180241
+2023,July,7,2023-07-01,Northern Borders Province,Arar,Named Destination,38947,66217461
+2023,July,7,2023-07-01,Northern Borders Province,Other NB,Other,39338,32112027
+2023,July,7,2023-07-01,Riyadh Province,Other Riyadh,Other,322755,397670152
+2023,July,7,2023-07-01,Riyadh Province,Riyadh,Named Destination,1037493,1974348502
+2023,July,7,2023-07-01,Tabuk Province,Al Wajh,Named Destination,15049,23053083
+2023,July,7,2023-07-01,Tabuk Province,Duba,Named Destination,20973,10592551
+2023,July,7,2023-07-01,Tabuk Province,Other Tabuk,Other,67473,34122243
+2023,July,7,2023-07-01,Tabuk Province,Tabuk,Named Destination,157313,240937266
+2023,July,7,2023-07-01,Tabuk Province,Umluj,Named Destination,20238,19065799
+2023,August,8,2023-08-01,AlQassim Province,Buraydah,Named Destination,226410,341732329
+2023,August,8,2023-08-01,AlQassim Province,Other AlQassim,Other,6246,5698689
+2023,August,8,2023-08-01,AlQassim Province,Rass,Named Destination,21703,50368563
+2023,August,8,2023-08-01,AlQassim Province,Unayzah,Named Destination,46685,36520659
+2023,August,8,2023-08-01,Albaha province,Al Bahah,Named Destination,92660,72909485
+2023,August,8,2023-08-01,Albaha province,BILJURASHI,Named Destination,10941,7857522
+2023,August,8,2023-08-01,Albaha province,Other AlBaha,Other,5891,2273101
+2023,August,8,2023-08-01,Aseer Province,Abha,Named Destination,328565,404714120
+2023,August,8,2023-08-01,Aseer Province,Khamis Mushait,Named Destination,165578,187767697
+2023,August,8,2023-08-01,Aseer Province,Other Aseer,Other,175417,110486355
+2023,August,8,2023-08-01,Eastern Province,Al Ahsa,Named Destination,227995,239495505
+2023,August,8,2023-08-01,Eastern Province,Al Khobar,Named Destination,129852,141357238
+2023,August,8,2023-08-01,Eastern Province,Dammam,Named Destination,458525,484427566
+2023,August,8,2023-08-01,Eastern Province,Other Eastern,Other,353068,582823638
+2023,August,8,2023-08-01,Hail Province,Hail,Named Destination,117239,177190128
+2023,August,8,2023-08-01,Hail Province,Other Hail,Other,17655,21378975
+2023,August,8,2023-08-01,Jazan Province,Jazan,Named Destination,54085,94077584
+2023,August,8,2023-08-01,Jazan Province,Other Jazan,Other,73679,47508209
+2023,August,8,2023-08-01,Jouf Province,Al Qurayyat,Named Destination,29219,31420118
+2023,August,8,2023-08-01,Jouf Province,Other Jouf,Other,6732,8540871
+2023,August,8,2023-08-01,Jouf Province,Sakaka,Named Destination,44963,61952556
+2023,August,8,2023-08-01,Madinah Province,Al Ula,Named Destination,23339,21261670
+2023,August,8,2023-08-01,Madinah Province,Madinah,Named Destination,412688,369942225
+2023,August,8,2023-08-01,Madinah Province,Other Madinah,Other,11980,11710827
+2023,August,8,2023-08-01,Madinah Province,Yanbu,Named Destination,82453,123474891
+2023,August,8,2023-08-01,Makkah Province,Jeddah,Named Destination,823990,1006720007
+2023,August,8,2023-08-01,Makkah Province,Makkah,Named Destination,621253,755145813
+2023,August,8,2023-08-01,Makkah Province,Other Makkah,Other,87037,55315363
+2023,August,8,2023-08-01,Makkah Province,Rabigh,Named Destination,32800,16493280
+2023,August,8,2023-08-01,Makkah Province,Taif,Named Destination,442838,379643015
+2023,August,8,2023-08-01,Najran Province,Najran,Named Destination,75945,83493814
+2023,August,8,2023-08-01,Najran Province,Other Najran,Other,18009,10193744
+2023,August,8,2023-08-01,Northern Borders Province,Arar,Named Destination,36504,118162216
+2023,August,8,2023-08-01,Northern Borders Province,Other NB,Other,39494,48389106
+2023,August,8,2023-08-01,Riyadh Province,Other Riyadh,Other,419282,386325227
+2023,August,8,2023-08-01,Riyadh Province,Riyadh,Named Destination,1013741,1665188675
+2023,August,8,2023-08-01,Tabuk Province,Al Wajh,Named Destination,16921,8552504
+2023,August,8,2023-08-01,Tabuk Province,Duba,Named Destination,22232,54547125
+2023,August,8,2023-08-01,Tabuk Province,Other Tabuk,Other,55886,41240710
+2023,August,8,2023-08-01,Tabuk Province,Tabuk,Named Destination,141540,247298827
+2023,August,8,2023-08-01,Tabuk Province,Umluj,Named Destination,18723,12432457
+2023,September,9,2023-09-01,AlQassim Province,Buraydah,Named Destination,228472,161041925
+2023,September,9,2023-09-01,AlQassim Province,Other AlQassim,Other,29785,47329739
+2023,September,9,2023-09-01,AlQassim Province,Rass,Named Destination,5513,3094167
+2023,September,9,2023-09-01,AlQassim Province,Unayzah,Named Destination,45518,31169836
+2023,September,9,2023-09-01,Albaha province,Al Bahah,Named Destination,41840,30557303
+2023,September,9,2023-09-01,Albaha province,BILJURASHI,Named Destination,8579,4455414
+2023,September,9,2023-09-01,Albaha province,Other AlBaha,Other,12726,8011211
+2023,September,9,2023-09-01,Aseer Province,Abha,Named Destination,170411,190632268
+2023,September,9,2023-09-01,Aseer Province,Khamis Mushait,Named Destination,138767,116499546
+2023,September,9,2023-09-01,Aseer Province,Other Aseer,Other,165787,143837810
+2023,September,9,2023-09-01,Eastern Province,Al Ahsa,Named Destination,275777,278686761
+2023,September,9,2023-09-01,Eastern Province,Al Khobar,Named Destination,136210,180637509
+2023,September,9,2023-09-01,Eastern Province,Dammam,Named Destination,394641,491595088
+2023,September,9,2023-09-01,Eastern Province,Other Eastern,Other,296920,351367352
+2023,September,9,2023-09-01,Hail Province,Hail,Named Destination,132010,291203691
+2023,September,9,2023-09-01,Hail Province,Other Hail,Other,11372,7021820
+2023,September,9,2023-09-01,Jazan Province,Jazan,Named Destination,66316,80964157
+2023,September,9,2023-09-01,Jazan Province,Other Jazan,Other,51030,51671557
+2023,September,9,2023-09-01,Jouf Province,Al Qurayyat,Named Destination,25531,17880168
+2023,September,9,2023-09-01,Jouf Province,Other Jouf,Other,6086,7422994
+2023,September,9,2023-09-01,Jouf Province,Sakaka,Named Destination,59682,63403367
+2023,September,9,2023-09-01,Madinah Province,Al Ula,Named Destination,27491,41586215
+2023,September,9,2023-09-01,Madinah Province,Madinah,Named Destination,354291,307668608
+2023,September,9,2023-09-01,Madinah Province,Other Madinah,Other,6686,2691459
+2023,September,9,2023-09-01,Madinah Province,Yanbu,Named Destination,70957,57365078
+2023,September,9,2023-09-01,Makkah Province,Jeddah,Named Destination,693734,1024315744
+2023,September,9,2023-09-01,Makkah Province,Makkah,Named Destination,493257,479402448
+2023,September,9,2023-09-01,Makkah Province,Other Makkah,Other,127370,69891084
+2023,September,9,2023-09-01,Makkah Province,Rabigh,Named Destination,34736,20170161
+2023,September,9,2023-09-01,Makkah Province,Taif,Named Destination,251234,210657296
+2023,September,9,2023-09-01,Najran Province,Najran,Named Destination,86608,165954091
+2023,September,9,2023-09-01,Najran Province,Other Najran,Other,11147,17963742
+2023,September,9,2023-09-01,Northern Borders Province,Arar,Named Destination,37222,45931645
+2023,September,9,2023-09-01,Northern Borders Province,Other NB,Other,36511,36777631
+2023,September,9,2023-09-01,Riyadh Province,Other Riyadh,Other,379778,303351624
+2023,September,9,2023-09-01,Riyadh Province,Riyadh,Named Destination,991741,1532379691
+2023,September,9,2023-09-01,Tabuk Province,Al Wajh,Named Destination,16035,15137922
+2023,September,9,2023-09-01,Tabuk Province,Duba,Named Destination,25059,11767511
+2023,September,9,2023-09-01,Tabuk Province,Other Tabuk,Other,32983,17735160
+2023,September,9,2023-09-01,Tabuk Province,Tabuk,Named Destination,138107,186281660
+2023,September,9,2023-09-01,Tabuk Province,Umluj,Named Destination,16660,11209349

@@ -1,0 +1,20 @@
+﻿Field,Type,Unit,Definition,Derivation,Scope / Missingness
+Year,integer,year,Reporting year (2023).,Raw header forward fill; filtered 2023.,Core analytical and dashboard tables; complete
+Month,text,month,"English month label, January–September.",Raw header forward fill; explicit whitelist.,Core analytical and dashboard tables; complete
+Month_Number,integer,1–9,Chronological month index.,Mapped from Month.,Core analytical and dashboard tables; complete
+Date,date,YYYY-MM-DD,"First day of reporting month, not a daily observation.",Year + Month_Number + day 1.,Core analytical and dashboard tables; complete
+Region,text,category,One of 13 administrative regions.,English region header; forward filled across columns.,Core analytical and dashboard tables; complete
+Destination,text,category,Destination name or region-specific Other category.,"English destination header, trimmed.",Core analytical and dashboard tables; complete
+Destination_Type,text,category,Named Destination or Other.,Other if destination label begins with Other; otherwise Named Destination.,Core analytical and dashboard tables; complete
+Tourists,integer,recorded overnight visitor counts,Recorded domestic overnight visitor volume; unique-person definitions unverified.,Raw indicator Tourists Number (Overnight Visitors).,Core analytical and dashboard tables; complete
+Spending_SAR,integer,SAR,Recorded tourism expenditure.,Raw indicator Tourists Spending (SAR).,Core analytical and dashboard tables; complete
+Dataset_Split,text,Training/Testing,Chronological membership.,Jan–Jun Training; Jul–Sep Testing.,Dashboard export; complete
+Predicted_Spending_SAR,float,SAR,Primary model estimate; may be negative.,"OLS prediction, test rows only.",Test prediction table and dashboard; training blanks intentionally retained
+Baseline_Prediction_SAR,float,SAR,Training-mean reference prediction.,"DummyRegressor mean, test only.",Test prediction table and dashboard; training blanks intentionally retained
+Residual_SAR,float,SAR,Actual minus predicted.,"Spending_SAR − Predicted_Spending_SAR, test only.",Test prediction table and dashboard; training blanks intentionally retained
+Absolute_Error_SAR,float,SAR,Absolute primary-model residual.,"abs(Residual_SAR), test only.",Test prediction table and dashboard; training blanks intentionally retained
+Baseline_Absolute_Error_SAR,float,SAR,Absolute baseline error.,"abs(actual − baseline), test only.",Test prediction table and dashboard; training blanks intentionally retained
+Squared_Error,float,SAR²,Primary-model squared residual.,"Residual_SAR², test only.",Test prediction table and dashboard; training blanks intentionally retained
+Error_Direction,text,category,"Underestimation, Overestimation, Exact.",Positive residual = underestimation; negative = overestimation; zero = exact.,Test prediction table and dashboard; training blanks intentionally retained
+Negative_Prediction,boolean,true/false,Predicted spending is less than zero.,"Predicted_Spending_SAR < 0, test only.",Test prediction table and dashboard; training blanks intentionally retained
+Actual_Spending_SAR,integer,SAR,Actual observed spending in test_predictions.csv.,"Copy of Spending_SAR, test only.",Test predictions table only; complete
